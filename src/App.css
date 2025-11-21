@@ -1,5 +1,7 @@
 .App {
   text-align: center;
+  background-color:#d9c5da;
+  padding: 20px;
 }
 
 .App-logo {
@@ -12,7 +14,28 @@
     animation: App-logo-spin infinite 20s linear;
   }
 }
+button, .MuiButton-root {
+  transition: all 0.3s ease-in-out;
+}
 
+button:hover, .MuiButton-root:hover {
+  transform: translateY(-2px);
+  box-shadow: 0px 4px 15px rgba(243, 33, 156, 0.3);
+}
+
+.MuiPaper-root {
+  background: #ffffffcc;
+  backdrop-filter: blur(6px);
+  border-radius: 16px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ======== TYPOGRAPHY ======== */
+h3, h5, h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #973d90;
+}
 .App-header {
   background-color: #282c34;
   min-height: 100vh;
@@ -22,6 +45,14 @@
   justify-content: center;
   font-size: calc(10px + 2vmin);
   color: white;
+  padding: 40px 20px;
+  border-bottom: 4px solid #0d47a1;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.089);
+}
+.App-header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+  font-weight: 600;
 }
 
 .App-link {
@@ -35,4 +66,18 @@
   to {
     transform: rotate(360deg);
   }
+
 }
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #90caf9;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #42a5f5;
+}
+
